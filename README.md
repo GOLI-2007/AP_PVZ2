@@ -115,12 +115,14 @@ gradlew.bat lwjgl3:run
 
 ## 👥 Contributors
 
-This project was developed collaboratively by:
+Developed as part of the Advanced Programming course by:
 
-- @yasin-2k
-- @HaniyehAkbari
-- @GOLI-2007
+- [**Yasin Teymouri Kia**](https://github.com/yasin-2k7)
+- [**Haniyeh Akbari**](https://github.com/HaniyehAkbari)
+- [**Zahra Golafshani**](https://github.com/GOLI-2007)
 
 ---
+
+**Developed as a collaborative Java and LibGDX game development project.** 🌱
 
 **Developed as a collaborative Java and LibGDX game development project.** 🌱

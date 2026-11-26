@@ -43,7 +43,7 @@ This project aims to recreate the game's main mechanics, visual experience, and 
 
 | Plant Collection | Quests |
 |:---:|:---:|
-| ![Plant Collection](screenshots/plantcollection.png) | ![Quests](screenshots/quests.png) |
+| ![Plant Collection](screenshots/plantcolection.png) | ![Quests](screenshots/quests.png) |
 
 | Mini-Game Menu | Vase Breaker |
 |:---:|:---:|
@@ -117,9 +117,9 @@ gradlew.bat lwjgl3:run
 
 This project was developed collaboratively by:
 
-- **Zahra Golafshani**
-- **Haniyeh Akbari**
-- **Yasin Teymouri Kia**
+- @yasin-2k
+- @HaniyehAkbari
+- @GOLI-2007
 
 ---
 

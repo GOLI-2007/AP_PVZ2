@@ -23,9 +23,9 @@ This project aims to recreate the game's main mechanics, visual experience, and 
 - **Mini-Games:** Includes Beghouled and Vase Breaker.
 - **Network Section:** A dedicated network-related section in the game interface.
 
-## 🕹️ Gameplay Preview
+## 🎮 Gameplay Preview
 
-![Gameplay Preview](README-assets/images/mainMenu.png)
+[Watch Gameplay Preview](screenshots/gameplay_gif.mp4)
 
 ## 📸 Screenshots
 
